@@ -1,0 +1,10 @@
+{
+  "name": "empath",
+  "version": "0.1.0",
+  "description": "Local vocal-tone analysis — energy, pitch, speech rate, arousal from a WAV. Prosodic heuristics, no cloud.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  }
+}

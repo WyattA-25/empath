@@ -1,0 +1,9 @@
+{
+  "port": 8094,
+  "frameMs": 30,
+  "hopMs": 15,
+  "pitchMinHz": 60,
+  "pitchMaxHz": 350,
+  "baselineAlpha": 0.06,
+  "weights": { "energy": 0.4, "rate": 0.35, "pitchVar": 0.25 }
+}
